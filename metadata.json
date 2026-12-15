@@ -1,0 +1,6 @@
+{
+  "name": "Taqdimot Studio",
+  "description": "Istalgan mavzu bo'yicha mukammal tuzilgan prezentatsiyalar yaratish, tahrirlash, namoyish qilish va PPTX formatida yuklab olish studiyasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
