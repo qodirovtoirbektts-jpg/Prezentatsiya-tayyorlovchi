@@ -106,8 +106,8 @@ export const PresentationMode: React.FC<PresentationModeProps> = ({
       {showNotes && (
         <div className="mx-auto mb-3 w-full max-w-4xl px-6">
           <div className="rounded-lg border border-slate-800 bg-slate-900 px-4 py-3 text-xs sm:text-sm text-slate-200 leading-relaxed">
-            <span className="font-semibold text-white mr-2">Ma’ruzachi izohi:</span>
-            {currentSlide.notes || 'Ushbu slayd uchun qo‘shimcha izoh kiritilmagan.'}
+            <span className="font-semibold text-white mr-2">Maʼruzachi izohi:</span>
+            {currentSlide.notes || 'Ushbu slayd uchun qoʻshimcha izoh kiritilmagan.'}
           </div>
         </div>
       )}

@@ -19,7 +19,7 @@ test('validateGenerationRequest rejects empty or short topic', () => {
 
 test('validateGenerationRequest clamps slideCount and accepts valid topic', () => {
   const res = validateGenerationRequest({
-    topic: "O'zbekistonda raqamli iqtisodiyot istiqbollari",
+    topic: "Oʻzbekistonda raqamli iqtisodiyot istiqbollari",
     slideCount: 99,
     language: 'uz',
     style: 'pitch',

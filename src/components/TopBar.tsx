@@ -28,7 +28,7 @@ export const TopBar: React.FC<TopBarProps> = ({
         Taqdimot Studio
       </button>
 
-      <nav aria-label="Asosiy bo'limlar" className="hidden md:flex items-center gap-6">
+      <nav aria-label="Asosiy boʻlimlar" className="hidden md:flex items-center gap-6">
         <button
           type="button"
           onClick={() => onSelectTab('create')}

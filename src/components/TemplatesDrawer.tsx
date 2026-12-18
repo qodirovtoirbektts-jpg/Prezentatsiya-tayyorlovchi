@@ -23,7 +23,7 @@ export const TemplatesDrawer: React.FC<TemplatesDrawerProps> = ({
           Tayyor shablonlar va saqlanganlar
         </h2>
         <p className="mt-1 text-xs text-slate-600 leading-relaxed">
-          Namuna taqdimotlardan birini oching yoki o‘zingiz yaratgan taqdimotlarga qayting.
+          Namuna taqdimotlardan birini oching yoki oʻzingiz yaratgan taqdimotlarga qayting.
         </p>
       </div>
 
@@ -60,7 +60,7 @@ export const TemplatesDrawer: React.FC<TemplatesDrawerProps> = ({
                     <button
                       type="button"
                       onClick={() => onDeleteSavedDeck(deck.id)}
-                      aria-label={`"${deck.title}" taqdimotini o'chirish`}
+                      aria-label={`"${deck.title}" taqdimotini oʻchirish`}
                       className="p-1 text-slate-400 hover:text-rose-600 rounded transition-colors shrink-0"
                     >
                       <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
@@ -74,7 +74,7 @@ export const TemplatesDrawer: React.FC<TemplatesDrawerProps> = ({
       )}
 
       <div className="space-y-2.5">
-        <p className="text-xs font-semibold text-slate-900">Boshlang‘ich shablonlar</p>
+        <p className="text-xs font-semibold text-slate-900">Boshlangʻich shablonlar</p>
         <div className="space-y-2">
           {STARTER_DECKS.map((deck) => {
             const isActive = deck.id === activeDeckId;

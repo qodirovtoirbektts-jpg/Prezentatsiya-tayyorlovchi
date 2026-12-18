@@ -29,7 +29,7 @@ export const THEME_MAP: Record<PresentationThemeId, ThemeTokens> = {
   'editorial-light': {
     id: 'editorial-light',
     name: 'Klassik Tahririyat',
-    description: 'Oq qog‘oz foni, serif sarlavha va to‘q siyoh aksenti',
+    description: 'Oq qogʻoz foni, serif sarlavha va toʻq siyoh aksenti',
     slideBg: '#FFFFFF',
     surfaceBg: '#F8FAFC',
     borderColor: '#E2E8F0',
@@ -49,7 +49,7 @@ export const THEME_MAP: Record<PresentationThemeId, ThemeTokens> = {
   'midnight-slate': {
     id: 'midnight-slate',
     name: 'Tungi Shifer',
-    description: 'Chuqur to‘q fon va oltin-och rangli kontrast',
+    description: 'Chuqur toʻq fon va oltin-och rangli kontrast',
     slideBg: '#0F172A',
     surfaceBg: '#1E293B',
     borderColor: '#334155',
@@ -68,7 +68,7 @@ export const THEME_MAP: Record<PresentationThemeId, ThemeTokens> = {
   },
   'forest-sage': {
     id: 'forest-sage',
-    name: 'Zumrad O‘rmon',
+    name: 'Zumrad Oʻrmon',
     description: 'Yengil kulrang-oq fon va chuqur zumrad aksent',
     slideBg: '#F7FAF8',
     surfaceBg: '#ECF3EE',
@@ -89,7 +89,7 @@ export const THEME_MAP: Record<PresentationThemeId, ThemeTokens> = {
   'royal-cobalt': {
     id: 'royal-cobalt',
     name: 'Qirollik Kobalt',
-    description: 'Toza oq fon va biznes kobalt ko‘k aksenti',
+    description: 'Toza oq fon va biznes kobalt koʻk aksenti',
     slideBg: '#FFFFFF',
     surfaceBg: '#EFF6FF',
     borderColor: '#DBEAFE',
@@ -189,7 +189,7 @@ export function normalizeSlide(raw: Partial<Slide>, index: number): Slide {
   const metrics = Array.isArray(raw.metrics)
     ? raw.metrics
         .map((m) => ({
-          label: String(m?.label ?? '').trim() || 'Ko‘rsatkich',
+          label: String(m?.label ?? '').trim() || 'Koʻrsatkich',
           value: String(m?.value ?? '').trim() || '0%',
           detail: String(m?.detail ?? '').trim(),
         }))
@@ -273,9 +273,9 @@ export function createBlankSlide(index: number, title?: string): Slide {
   return {
     id: makeSlideId(index),
     layout: index === 0 ? 'title' : 'agenda',
-    kicker: `Bo‘lim ${String(index + 1).padStart(2, '0')}`,
+    kicker: `Boʻlim ${String(index + 1).padStart(2, '0')}`,
     title: title || `Yangi slayd ${index + 1}`,
-    subtitle: "Asosiy g‘oya va qisqa izohni bu yerga yozing.",
+    subtitle: "Asosiy gʻoya va qisqa izohni bu yerga yozing.",
     bullets: [
       "Birinchi asosiy fikr va dalil",
       "Ikkinchi muhim tahlil nuqtasi",
@@ -290,12 +290,12 @@ export function createBlankSlide(index: number, title?: string): Slide {
       points: ["Aniq harakat rejasi", "Kutilayotgan natija"],
     },
     metrics: [
-      { label: "O‘sish sur’ati", value: "+42%", detail: "Yillik ko‘rsatkich" },
+      { label: "Oʻsish surʼati", value: "+42%", detail: "Yillik koʻrsatkich" },
       { label: "Samaradorlik", value: "3.4x", detail: "Vaqt tejalishi" },
       { label: "Qamrov", value: "120K", detail: "Faol foydalanuvchilar" },
     ],
     steps: [
-      { phase: "01", title: "Tahlil", description: "Boshlang‘ich ma’lumotlarni yig‘ish" },
+      { phase: "01", title: "Tahlil", description: "Boshlangʻich maʼlumotlarni yigʻish" },
       { phase: "02", title: "Loyihalash", description: "Asosiy strategiyani tuzish" },
       { phase: "03", title: "Joriy etish", description: "Natijalarni amaliyotga tatbiq etish" },
     ],

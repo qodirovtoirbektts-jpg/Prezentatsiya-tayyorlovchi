@@ -17,8 +17,8 @@ interface GeneratorPanelProps {
 }
 
 const EXAMPLE_TOPICS = [
-  "Sun'iy intellektning tibbiyotdagi o'rni",
-  "O'zbekistonda ekologik turizmni rivojlantirish",
+  "Sunʼiy intellektning tibbiyotdagi oʻrni",
+  "Oʻzbekistonda ekologik turizmni rivojlantirish",
   "Kichik biznes uchun raqamli marketing strategiyasi",
 ];
 
@@ -62,10 +62,10 @@ export const GeneratorPanel: React.FC<GeneratorPanelProps> = ({
     <div className="space-y-6">
       <div>
         <h2 className="text-base font-semibold text-slate-900">
-          Mavzu bo‘yicha prezentatsiya yaratish
+          Mavzu boʻyicha prezentatsiya yaratish
         </h2>
         <p className="mt-1 text-xs text-slate-600 leading-relaxed">
-          Istalgan mavzuni kiriting — tizim mantiqiy tuzilma, slayd matnlari va ma’ruzachi izohlarini tayyorlaydi.
+          Istalgan mavzuni kiriting — tizim mantiqiy tuzilma, slayd matnlari va maʼruzachi izohlarini tayyorlaydi.
         </p>
       </div>
 
@@ -85,7 +85,7 @@ export const GeneratorPanel: React.FC<GeneratorPanelProps> = ({
               setTopic(e.target.value);
               if (localError) setLocalError(null);
             }}
-            placeholder="Masalan: O'zbekistonda yashil energetika va quyosh stansiyalari istiqboli"
+            placeholder="Masalan: Oʻzbekistonda yashil energetika va quyosh stansiyalari istiqboli"
             className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-slate-900 focus:outline-none"
           />
           <div className="mt-2 flex flex-wrap gap-1.5">
@@ -136,7 +136,7 @@ export const GeneratorPanel: React.FC<GeneratorPanelProps> = ({
               onChange={(e) => setLanguage(e.target.value as PresentationLanguage)}
               className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm text-slate-900 focus:border-slate-900 focus:outline-none"
             >
-              <option value="uz">O‘zbekcha</option>
+              <option value="uz">Oʻzbekcha</option>
               <option value="en">English</option>
               <option value="ru">Русский</option>
             </select>
@@ -177,7 +177,7 @@ export const GeneratorPanel: React.FC<GeneratorPanelProps> = ({
             className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm text-slate-900 focus:border-slate-900 focus:outline-none"
           >
             <option value="business">Biznes va strategiya</option>
-            <option value="academic">Akademik / O‘quv</option>
+            <option value="academic">Akademik / Oʻquv</option>
             <option value="pitch">Startap Pitch Deck</option>
             <option value="creative">Ijodiy hikoya</option>
           </select>

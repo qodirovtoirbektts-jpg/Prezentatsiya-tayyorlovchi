@@ -14,7 +14,7 @@ const LAYOUT_DISPLAY_NAMES: Record<Slide['layout'], string> = {
   title: 'Muqova',
   agenda: 'Reja',
   'two-column': 'Ikki ustun',
-  metrics: 'Ko‘rsatkichlar',
+  metrics: 'Koʻrsatkichlar',
   timeline: 'Bosqichlar',
   closing: 'Xulosa',
 };

@@ -114,7 +114,7 @@ export default function App() {
         body: JSON.stringify(input),
       });
 
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
       if (!res.ok) {
         throw new Error(data?.error || 'Taqdimot yaratishda xatolik yuz berdi.');
       }
@@ -125,7 +125,7 @@ export default function App() {
       setSavedDecks((prev) => [newDeck, ...prev.filter((d) => d.id !== newDeck.id)].slice(0, 12));
     } catch (err) {
       setGenerateError(
-        err instanceof Error ? err.message : 'Server bilan bog‘lanishda xatolik yuz berdi.'
+        err instanceof Error ? err.message : 'Server bilan bogʻlanishda xatolik yuz berdi.'
       );
     } finally {
       setIsGenerating(false);
@@ -148,7 +148,7 @@ export default function App() {
         }),
       });
 
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
       if (!res.ok) {
         throw new Error(data?.error || 'Slaydni yangilashda xatolik yuz berdi.');
       }
@@ -349,7 +349,7 @@ export default function App() {
             {/* Slide Stepper & Speaker Notes Preview */}
             <div className="rounded-xl border border-slate-200 bg-white p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="min-w-0 flex-1">
-                <p className="text-xs font-medium text-slate-500 mb-1">Ma’ruzachi izohi</p>
+                <p className="text-xs font-medium text-slate-500 mb-1">Maʼruzachi izohi</p>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                   {currentSlide.notes || 'Ushbu slayd uchun izoh mavjud emas.'}
                 </p>
@@ -360,7 +360,7 @@ export default function App() {
                   type="button"
                   onClick={() => setSelectedSlideIndex((prev) => Math.max(0, prev - 1))}
                   disabled={safeIndex === 0}
-                  aria-label="Oldingi slaydga o'tish"
+                  aria-label="Oldingi slaydga oʻtish"
                   className="p-2 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 disabled:opacity-40 transition-colors"
                 >
                   <ChevronLeft className="w-4 h-4" aria-hidden="true" />
@@ -374,7 +374,7 @@ export default function App() {
                     setSelectedSlideIndex((prev) => Math.min(deck.slides.length - 1, prev + 1))
                   }
                   disabled={safeIndex === deck.slides.length - 1}
-                  aria-label="Keyingi slaydga o'tish"
+                  aria-label="Keyingi slaydga oʻtish"
                   className="p-2 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 disabled:opacity-40 transition-colors"
                 >
                   <ChevronRight className="w-4 h-4" aria-hidden="true" />

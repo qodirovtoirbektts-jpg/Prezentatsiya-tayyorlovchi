@@ -13,9 +13,9 @@ interface SlideEditorPanelProps {
 
 const LAYOUT_OPTIONS: { value: SlideLayout; label: string }[] = [
   { value: 'title', label: 'Muqova (Title)' },
-  { value: 'agenda', label: 'Reja / Ro‘yxat' },
+  { value: 'agenda', label: 'Reja / Roʻyxat' },
   { value: 'two-column', label: 'Ikki ustunli qiyos' },
-  { value: 'metrics', label: 'Ko‘rsatkichlar (Metrics)' },
+  { value: 'metrics', label: 'Koʻrsatkichlar (Metrics)' },
   { value: 'timeline', label: 'Bosqichlar (Timeline)' },
   { value: 'closing', label: 'Yakuniy xulosa' },
 ];
@@ -44,7 +44,7 @@ export const SlideEditorPanel: React.FC<SlideEditorPanelProps> = ({
     }
     if (nextLayout === 'metrics' && (!updated.metrics || updated.metrics.length === 0)) {
       updated.metrics = [
-        { label: 'O‘sish', value: '+35%', detail: 'Yillik natija' },
+        { label: 'Oʻsish', value: '+35%', detail: 'Yillik natija' },
         { label: 'Samaradorlik', value: '2.5x', detail: 'Tezlik oshishi' },
         { label: 'Qamrov', value: '10K+', detail: 'Foydalanuvchilar' },
       ];
@@ -223,7 +223,7 @@ export const SlideEditorPanel: React.FC<SlideEditorPanelProps> = ({
               htmlFor="right-col-heading"
               className="block text-xs font-medium text-slate-700 mb-1"
             >
-              O‘ng ustun sarlavhasi
+              Oʻng ustun sarlavhasi
             </label>
             <input
               id="right-col-heading"
@@ -246,7 +246,7 @@ export const SlideEditorPanel: React.FC<SlideEditorPanelProps> = ({
               htmlFor="right-col-points"
               className="block text-xs font-medium text-slate-700 mb-1"
             >
-              O‘ng ustun bandlari
+              Oʻng ustun bandlari
             </label>
             <textarea
               id="right-col-points"
@@ -269,13 +269,13 @@ export const SlideEditorPanel: React.FC<SlideEditorPanelProps> = ({
 
       {slide.layout === 'metrics' && (
         <div className="space-y-3">
-          <p className="text-xs font-medium text-slate-700">Ko‘rsatkichlar</p>
+          <p className="text-xs font-medium text-slate-700">Koʻrsatkichlar</p>
           {(slide.metrics ?? []).map((m, idx) => (
             <div key={idx} className="p-2.5 rounded-lg border border-slate-200 bg-slate-50 space-y-2">
               <div className="grid grid-cols-2 gap-2">
                 <input
                   type="text"
-                  aria-label={`${idx + 1}-ko'rsatkich nomi`}
+                  aria-label={`${idx + 1}-koʻrsatkich nomi`}
                   value={m.label}
                   onChange={(e) => {
                     const next = [...(slide.metrics ?? [])];
@@ -287,7 +287,7 @@ export const SlideEditorPanel: React.FC<SlideEditorPanelProps> = ({
                 />
                 <input
                   type="text"
-                  aria-label={`${idx + 1}-ko'rsatkich qiymati`}
+                  aria-label={`${idx + 1}-koʻrsatkich qiymati`}
                   value={m.value}
                   onChange={(e) => {
                     const next = [...(slide.metrics ?? [])];
@@ -300,7 +300,7 @@ export const SlideEditorPanel: React.FC<SlideEditorPanelProps> = ({
               </div>
               <input
                 type="text"
-                aria-label={`${idx + 1}-ko'rsatkich izohi`}
+                aria-label={`${idx + 1}-koʻrsatkich izohi`}
                 value={m.detail}
                 onChange={(e) => {
                   const next = [...(slide.metrics ?? [])];
@@ -368,7 +368,7 @@ export const SlideEditorPanel: React.FC<SlideEditorPanelProps> = ({
           htmlFor="slide-notes-input"
           className="block text-xs font-medium text-slate-700 mb-1.5"
         >
-          Ma’ruzachi izohlari (Speaker Notes)
+          Maʼruzachi izohlari (Speaker Notes)
         </label>
         <textarea
           id="slide-notes-input"
@@ -391,7 +391,7 @@ export const SlideEditorPanel: React.FC<SlideEditorPanelProps> = ({
           type="text"
           value={instruction}
           onChange={(e) => setInstruction(e.target.value)}
-          placeholder="Masalan: Matnni qisqartir va aniq fakt qo‘sh"
+          placeholder="Masalan: Matnni qisqartir va aniq fakt qoʻsh"
           className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs text-slate-900 placeholder:text-slate-400 focus:border-slate-900 focus:outline-none"
         />
         {refineError && (

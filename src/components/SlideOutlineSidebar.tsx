@@ -14,9 +14,9 @@ interface SlideOutlineSidebarProps {
 
 const LAYOUT_LABELS: Record<SlideLayout, string> = {
   title: 'Muqova',
-  agenda: 'Reja / Ro‘yxat',
+  agenda: 'Reja / Roʻyxat',
   'two-column': 'Ikki ustun',
-  metrics: 'Ko‘rsatkichlar',
+  metrics: 'Koʻrsatkichlar',
   timeline: 'Bosqichlar',
   closing: 'Yakuniy',
 };
@@ -32,7 +32,7 @@ export const SlideOutlineSidebar: React.FC<SlideOutlineSidebarProps> = ({
 }) => {
   return (
     <aside
-      aria-label="Slaydlar ro'yxati"
+      aria-label="Slaydlar roʻyxati"
       className="no-print w-full lg:w-[272px] shrink-0 bg-white border-b lg:border-b-0 lg:border-r border-slate-200 flex flex-col lg:h-[calc(100vh-3.5rem)]"
     >
       <div className="px-4 py-3.5 border-b border-slate-200 flex items-center justify-between gap-2">
@@ -47,7 +47,7 @@ export const SlideOutlineSidebar: React.FC<SlideOutlineSidebarProps> = ({
           className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium text-slate-900 bg-slate-100 hover:bg-slate-200 rounded-md transition-colors whitespace-nowrap shrink-0"
         >
           <Plus className="w-3.5 h-3.5" aria-hidden="true" />
-          <span>Slayd qo‘shish</span>
+          <span>Slayd qoʻshish</span>
         </button>
       </div>
 
@@ -96,7 +96,7 @@ export const SlideOutlineSidebar: React.FC<SlideOutlineSidebarProps> = ({
                   type="button"
                   onClick={() => onMoveSlide(index, index - 1)}
                   disabled={index === 0}
-                  aria-label={`${index + 1}-slaydni yuqoriga ko'tarish`}
+                  aria-label={`${index + 1}-slaydni yuqoriga koʻtarish`}
                   className={`p-1 rounded transition-colors disabled:opacity-30 ${
                     isSelected ? 'hover:bg-slate-800 text-slate-300' : 'hover:bg-slate-200 text-slate-600'
                   }`}
@@ -128,7 +128,7 @@ export const SlideOutlineSidebar: React.FC<SlideOutlineSidebarProps> = ({
                   type="button"
                   onClick={() => onDeleteSlide(index)}
                   disabled={slides.length <= 1}
-                  aria-label={`${index + 1}-slaydni o'chirish`}
+                  aria-label={`${index + 1}-slaydni oʻchirish`}
                   className={`p-1 rounded transition-colors disabled:opacity-30 ${
                     isSelected ? 'hover:bg-slate-800 text-slate-300' : 'hover:bg-slate-200 text-rose-600'
                   }`}
